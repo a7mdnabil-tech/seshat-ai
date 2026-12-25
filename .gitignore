@@ -1,0 +1,18 @@
+# build output and tool state
+build/
+.gradle/
+.kotlin/
+local.properties
+captures/
+*.iml
+.idea/
+
+# signing material never belongs in the source: the key, its passwords and the app bundle
+*.jks
+*.keystore
+keystore.properties
+
+# local artefacts
+*.apk
+*.aab
+*.log

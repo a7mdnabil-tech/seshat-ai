@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#F3EADA</color>
+    <color name="paper">#F3EADA</color>
+    <color name="surface2">#E6D9BE</color>
+    <color name="ink">#221F1A</color>
+    <color name="copper">#A8552B</color>
+    <color name="blue">#1F5C63</color>
+    <color name="muted">#6E6659</color>
+    <style name="Theme.Seshat" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#F3EADA</item>
+        <item name="android:windowBackground">#F3EADA</item>
+        <item name="android:navigationBarColor">#F3EADA</item>
+    </style>
+</resources>
